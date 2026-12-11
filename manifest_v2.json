@@ -124,6 +124,12 @@
     }
   },
   "ext": {
+    "i18n": {
+      "en": {
+        "name": "CLOCK GRID",
+        "description": "## What's new\n\n- Added **Xiaomi Smart Band 9** and **REDMI Watch 5**\n\n## Supported devices\n\n- Xiaomi Smart Band 10 / 11 (incl. NFC)\n- Xiaomi Smart Band 9\n- Xiaomi Smart Band 9 Pro / 10 Pro\n- REDMI Watch 5 / 6\n\n## Description\n\nCLOCK GRID — clock-hand grid face, orange and gray two-tone\n\nThe screen holds 24 small round dials, each with two black hands. The top three rows are orange and form the hours; the bottom three rows are gray and form the minutes. The hands swing to different angles, and six small dials together make one digit\n\nWhen you raise your wrist and the screen wakes, all the hands spin one full turn together and stop at exactly the current time; in AOD only the dimmed circle outlines and the hands remain\n\nUpdate: added a REDMI Watch 6 version\n\nDue to AstroBox platform limits, Live Photos can't be uploaded. To see the screen-on and AOD animations, plus detailed instructions on how to use it, head over to Xiaohongshu (RedNote) @叫我Brin就好\n\nPaid face resources will be updated later through the Afdian platform built into AstroBox"
+      }
+    },
     "enableAstroBoxCreatorFeatures": true
   }
 }
